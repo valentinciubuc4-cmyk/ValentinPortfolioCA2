@@ -13,7 +13,7 @@ body {
 
 /* Navigation */
 .navbar {
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 3px 12px rgba(153, 137, 58, 0.15);
 }
 
 .navbar-brand {
@@ -26,7 +26,7 @@ body {
 }
 
 .navbar-nav .nav-link:hover {
-    color: #007bff;
+    color: #e6cc05;
 }
 
 /* Main sections */
@@ -43,7 +43,11 @@ main.container > section {
 
 /* Homepage */
 #home {
-    background: linear-gradient(120deg, #f8f9fa, #e9ecef);
+    background: linear-gradient(120deg, #718193, #d0cdcd);
+}
+
+section {
+    background: linear-gradient(120deg, #718193, #d0cdcd);
 }
 
 #home h1 {
@@ -63,7 +67,7 @@ main.container > section {
 
 /* Project and experience cards */
 .card {
-    border: 1px solid #e3e8f0;
+    border: 1px solid #3a3d43;
     border-radius: 14px;
     overflow: hidden;
     transition: transform 0.2s ease;
@@ -91,7 +95,7 @@ main.container > section {
 
 /* Education tables */
 .table {
-    background-color: white;
+    background-color: rgb(105, 102, 102);
 }
 
 .table th {
@@ -187,3 +191,41 @@ a:focus-visible .cert-badge {
         transition: none;
     }
 }
+
+/* Education results selector */
+.grade-year {
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    background-color: #ffffff;
+    padding: 0 16px;
+}
+
+/* Professional academic results headings */
+.grade-summary {
+    padding: 18px 12px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: #234568;
+    background-color: #f3f7fb;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.grade-summary:hover {
+    color: #17324d;
+    background-color: #e4eef8;
+}
+
+.grade-summary:focus-visible {
+    outline: 3px solid #ffc107;
+    outline-offset: 3px;
+}
+
+.grade-gpa {
+    background-color: #dceaf7;
+    color: #234568;
+    font-size: 0.85rem;
+    padding: 8px 12px;
+}
+
