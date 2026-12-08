@@ -100,6 +100,20 @@ document.addEventListener('DOMContentLoaded', function () {
         alert('Form submitted successfully!');
         contactForm.reset();
     });
+
+    
+    // Close the mobile navigation after selecting a section
+    const navLinks = document.querySelectorAll("#navbarNav .nav-link");
+    const navbarMenu = document.getElementById("navbarNav");
+    
+    navLinks.forEach(function (link) {
+        link.addEventListener("click", function () {
+            if (navbarMenu.classList.contains("show")) {
+                bootstrap.Collapse.getOrCreateInstance(navbarMenu).hide();
+            }
+        });
+    });
+
 });
 
 
