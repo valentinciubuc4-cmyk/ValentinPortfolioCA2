@@ -1,0 +1,150 @@
+/* General page styles */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px; /* Adjust this value based on your fixed header height */
+}   
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}  
+
+/* Navigation */
+.navbar {
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #007bff;
+}
+
+/* Main sections */
+main.container > section {
+    background-color: white;
+    border: 1px solid #e3e8f0;
+    border-radius: 18px;
+    padding-left: 35px;
+    padding-right: 35px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    scroll-margin-top: 85px; /* Adjust this value based on your fixed header height */
+}
+
+/* Homepage */
+#home {
+    background: linear-gradient(120deg, #f8f9fa, #e9ecef);
+}
+
+#home h1 {
+    font-weight: 800;
+    font-size: 2.8rem;
+}
+
+#home image {
+    width: 100%;
+    max-width: 380px;
+    max-height: 440px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Project and experience cards */
+.card {
+    border: 1px solid #e3e8f0;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+/* Skills badges */
+.badge {
+    font-size: 0.85rem;
+    padding: 9px 12px;
+}
+
+/* Education tables */
+.table {
+    background-color: white;
+}
+
+.table th {
+    font-weight: bold;
+}
+
+/* Certifications */
+.list-group-item {
+    padding: 14px;
+}
+
+/* Footer */
+footer {
+    background-color: #212529;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+/* Mobile responsive design */
+@media (max-width: 767px) {
+
+    main.container > section {
+        padding-left: 18px;
+        padding-right: 18px;
+        border-radius: 12px;
+    }
+
+    #home h1 {
+        font-size: 2rem;
+    }
+
+    #home img {
+        max-height: 320px;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .card {
+        transition: none;
+    }
+}
