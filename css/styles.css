@@ -148,3 +148,17 @@ footer p {
         transition: none;
     }
 }
+
+/* Smooth navigation between sections */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
