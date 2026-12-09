@@ -12,28 +12,36 @@ document.addEventListener('DOMContentLoaded', function () {
     // Update card visibility based on search query and selected category
     function updateCards() {
 
+        // Get the search query and convert it to lowercase for case-insensitive matching
         const query = searchBox.value.trim().toLowerCase();
         let shown = 0;
 
+        // Loop through each card and determine if it should be visible
         cards.forEach(function (card) {
 
+            // Check if the card matches the search query and selected category
             const matchesQuery =
                 card.textContent.toLowerCase().includes(query);
 
+            // Check if the card matches the selected category or if 'all' is selected
             const matchesCategory =
                 category === 'all' ||
                 card.dataset.category === category;
 
+            // Determine if the card should be visible based on both conditions
             const visible = matchesQuery && matchesCategory;
 
+            // Toggle the 'd-none' class to show or hide the card
             card.classList.toggle('d-none', !visible);
 
+            // Increment the shown count if the card is visible
             if (visible) {
                 shown++;
             }
 
         });
 
+        // Update the result count text to reflect the number of visible projects
         resultCount.textContent =
             `Showing ${shown} of ${cards.length} projects`;
     }
@@ -53,7 +61,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Dynamic project details modal
     const projectModal = document.getElementById('projectDetailsModal');
-      
+
     projectModal.addEventListener('show.bs.modal', function (event) {
         // Button that triggered the modal
         const button = event.relatedTarget;
@@ -63,7 +71,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const description = button.dataset.description;
         const technologies = button.dataset.technologies;
         const duration = button.dataset.duration;
-        
+
         // Update the modal's content
         document.getElementById('projectTitle').textContent =
             title;
@@ -82,6 +90,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // Contact form validation
     const contactForm = document.getElementById('contactForm');
 
+    // Add event listener for form submission
     contactForm.addEventListener('submit', function (event) {
         // Prevent default form submission
         event.preventDefault();
@@ -90,7 +99,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const name = document.getElementById('name').value.trim();
         const email = document.getElementById('email').value.trim();
         const message = document.getElementById('message').value.trim();
-        
+
         // Basic validation to check if fields are filled
         if (!name || !email || !message) {
             alert('Please fill in all fields.');
@@ -109,7 +118,7 @@ document.addEventListener('DOMContentLoaded', function () {
         contactForm.reset();
     });
 
-    
+
     // Close the mobile navigation after selecting a section
     const navLinks = document.querySelectorAll("#navbarNav .nav-link");
     const navbarMenu = document.getElementById("navbarNav");
