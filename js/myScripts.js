@@ -46,7 +46,6 @@ document.addEventListener('DOMContentLoaded', function () {
     searchBox.addEventListener('input', updateCards);
     updateCards();
 
-    // Dynamic project details modal
 
     // Dynamic project details modal
     const projectModal = document.getElementById('projectDetailsModal');
@@ -115,9 +114,3 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 });
-
-
-
-
-
-
