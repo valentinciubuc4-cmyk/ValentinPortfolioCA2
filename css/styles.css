@@ -1,3 +1,4 @@
+/* body of the CSS file */
 body {
     font-family: Arial, sans-serif;
     margin: 0;
@@ -10,15 +11,18 @@ body {
     box-shadow: 0 3px 12px rgba(153, 137, 58, 0.15);
 }
 
+/* Navbar brand */
 .navbar-brand {
     font-size: 1.5rem;
     font-weight: bold;
 }
 
+/* Navigation links */
 .navbar-nav .nav-link {
   font-weight: 500;
 }
 
+/* Change color on hover for navigation links */
 .navbar-nav .nav-link:hover {
     color: #e6cc05;
 }
@@ -54,16 +58,18 @@ main.container > section .card {
     text-decoration: underline;
 }
 
+/* Change color on hover for contact links */
 #contact a:not(.btn):hover {
     color: #ffe7a0;
 }
 
-
+/* Home section */
 #home h1 {
     font-weight: 800;
     font-size: 2.8rem;
 }
 
+/* Home section image */
 #home img {
     width: 100%;
     max-width: 380px;
@@ -82,10 +88,12 @@ main.container > section .card {
     transition: transform 0.2s ease;
 }
 
+/* Scale up the card on hover */
 .card:hover {
     transform: translateY(-3px);
 }
 
+/* Card titles */
 .card-title {
     font-weight: bold;
 }
@@ -107,6 +115,7 @@ main.container > section .card {
     background-color: rgb(105, 102, 102);
 }
 
+/* Table headers */
 .table th {
     font-weight: bold;
 }
@@ -124,6 +133,7 @@ footer {
     text-align: center;
 }
 
+/* Footer text */
 footer p {
     margin-bottom: 0;
 }
@@ -168,7 +178,7 @@ html {
     scroll-padding-top: 90px;
 }
 
-
+/* Project images */
 .project-image {
     width: 100%;
     height: 200px;
@@ -184,11 +194,13 @@ html {
     transition: transform 0.2s ease;
 }
 
+/* Scale up the certification badge on hover and focus */
 a:hover .cert-badge,
 a:focus-visible .cert-badge {
     transform: scale(1.05);
 }
 
+/* Remove transition for users who prefer reduced motion */
 @media (prefers-reduced-motion: reduce) {
     .cert-badge {
         transition: none;
@@ -215,16 +227,19 @@ a:focus-visible .cert-badge {
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
+/* Change background and text color on hover */
 .grade-summary:hover {
     color: #17324d;
     background-color: #e4eef8;
 }
 
+/* Change background and text color on focus */
 .grade-summary:focus-visible {
     outline: 3px solid #ffc107;
     outline-offset: 3px;
 }
 
+/* Professional academic results details */
 .grade-gpa {
     background-color: #dceaf7;
     color: #234568;
