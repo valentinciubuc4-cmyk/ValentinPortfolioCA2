@@ -1,13 +1,15 @@
 
-
+// JavaScript for filtering and searching projects, modal handling, and form validation
 document.addEventListener('DOMContentLoaded', function () {
     const cards = document.querySelectorAll('.project-item');
     const searchBox = document.getElementById('projectSearch');
     const buttons = document.querySelectorAll('[data-filter]');
     const resultCount = document.getElementById('resultCount');
 
+    // Initialize category to 'all' to show all projects by default
     let category = 'all';
 
+    // Update card visibility based on search query and selected category
     function updateCards() {
 
         const query = searchBox.value.trim().toLowerCase();
@@ -36,6 +38,7 @@ document.addEventListener('DOMContentLoaded', function () {
             `Showing ${shown} of ${cards.length} projects`;
     }
 
+    // Filter buttons
     buttons.forEach(function (button) {
         button.addEventListener('click', function () {
             category = button.getAttribute('data-filter');
@@ -43,22 +46,25 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
+    // Search box
     searchBox.addEventListener('input', updateCards);
     updateCards();
 
 
     // Dynamic project details modal
     const projectModal = document.getElementById('projectDetailsModal');
-
+      
     projectModal.addEventListener('show.bs.modal', function (event) {
-
+        // Button that triggered the modal
         const button = event.relatedTarget;
 
+        // Extract info from data-* attributes
         const title = button.dataset.title;
         const description = button.dataset.description;
         const technologies = button.dataset.technologies;
         const duration = button.dataset.duration;
-
+        
+        // Update the modal's content
         document.getElementById('projectTitle').textContent =
             title;
 
@@ -77,12 +83,15 @@ document.addEventListener('DOMContentLoaded', function () {
     const contactForm = document.getElementById('contactForm');
 
     contactForm.addEventListener('submit', function (event) {
+        // Prevent default form submission
         event.preventDefault();
 
+        // Get form values
         const name = document.getElementById('name').value.trim();
         const email = document.getElementById('email').value.trim();
         const message = document.getElementById('message').value.trim();
-
+        
+        // Basic validation to check if fields are filled
         if (!name || !email || !message) {
             alert('Please fill in all fields.');
             return;
@@ -96,7 +105,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         // If validation passes, you can submit the form or perform other actions
-        alert('Form submitted successfully!');
+        alert('Demo completed successfully. No message was sent. Thank you for your interest!');
         contactForm.reset();
     });
 
@@ -104,7 +113,8 @@ document.addEventListener('DOMContentLoaded', function () {
     // Close the mobile navigation after selecting a section
     const navLinks = document.querySelectorAll("#navbarNav .nav-link");
     const navbarMenu = document.getElementById("navbarNav");
-    
+
+    // Add event listener to each nav link
     navLinks.forEach(function (link) {
         link.addEventListener("click", function () {
             if (navbarMenu.classList.contains("show")) {
@@ -114,3 +124,5 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 });
+
+
