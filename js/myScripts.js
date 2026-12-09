@@ -62,6 +62,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // Dynamic project details modal
     const projectModal = document.getElementById('projectDetailsModal');
 
+    // Event listener for when the modal is about to be shown
     projectModal.addEventListener('show.bs.modal', function (event) {
         // Button that triggered the modal
         const button = event.relatedTarget;
